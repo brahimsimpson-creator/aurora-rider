@@ -2,7 +2,7 @@
 
 A free, open-source, mobile-first browser game. Ride an old motorcycle through the city, dodge obstacles, collect rewards, and upgrade your bike. It runs directly in the browser, with no install needed.
 
-**▶ Play:** [add your link here]
+**▶ Play:** [https://brahimsimpson-creator.github.io/agouza-rider/]
 
 ## Features
 
